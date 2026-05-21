@@ -1,0 +1,9 @@
+[
+    {
+        "id_detalle": 1,
+        "id_venta": 1,
+        "id_producto": 6,
+        "cantidad": 3,
+        "subtotal": 3.3000000000000003
+    }
+]

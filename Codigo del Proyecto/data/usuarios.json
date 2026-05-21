@@ -1,0 +1,14 @@
+[
+    {
+        "id_usuario": 1,
+        "usuario": "admin",
+        "contrasena": "123",
+        "tipo_usuario": "Administrador"
+    },
+    {
+        "id_usuario": 2,
+        "usuario": "empleado",
+        "contrasena": "123",
+        "tipo_usuario": "Empleado"
+    }
+]

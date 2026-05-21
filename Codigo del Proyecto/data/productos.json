@@ -1,0 +1,44 @@
+[
+    {
+        "id_producto": 1,
+        "nombre": "Agua",
+        "descripcion": "Botella de agua pura 600ml",
+        "precio": 0.5,
+        "stock": 30
+    },
+    {
+        "id_producto": 2,
+        "nombre": "Jugo",
+        "descripcion": "Jugo natural de naranja",
+        "precio": 0.75,
+        "stock": 20
+    },
+    {
+        "id_producto": 3,
+        "nombre": "Gaseosa",
+        "descripcion": "Bebida gaseosa cola 500ml",
+        "precio": 1.0,
+        "stock": 15
+    },
+    {
+        "id_producto": 4,
+        "nombre": "Agua Mineral",
+        "descripcion": "Agua mineral sin gas",
+        "precio": 0.65,
+        "stock": 25
+    },
+    {
+        "id_producto": 5,
+        "nombre": "Jugo de Manzana",
+        "descripcion": "Jugo de manzana en lata",
+        "precio": 0.85,
+        "stock": 18
+    },
+    {
+        "id_producto": 6,
+        "nombre": "Gaseosa Naranja",
+        "descripcion": "Bebida gaseosa sabor naranja",
+        "precio": 1.1,
+        "stock": 9
+    }
+]
