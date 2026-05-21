@@ -1,5 +1,4 @@
 # Sistema_Inventario_Tarea2_E.P._N.C.
-# Sistema de Inventario
 
 Proyecto desarrollado en Python para la gestión de inventario.
 
@@ -12,7 +11,7 @@ Proyecto desarrollado en Python para la gestión de inventario.
 ## Tecnologías
 - Python
 - Tkinter
-- MySQL
+- Base de datos en Json
 
 ## Autores
 Edenilson Perez & Nestor Chavez
